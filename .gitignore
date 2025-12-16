@@ -1,0 +1,18 @@
+"node_modules/" 
+".firebase/" 
+"firebase-debug.log" 
+"firestore-debug.log" 
+".env" 
+"node_modules/" 
+".firebase/" 
+"*.cache" 
+"*.log" 
+echo "node_modules/" >> .gitignore
+echo ".firebase/" >> .gitignore
+echo "Claude/" >> .gitignore
+echo "*.cache" >> .gitignore
+echo "firebase-debug.log" >> .gitignore
+echo "firestore-debug.log" >> .gitignore
+"node_modules/" 
+".firebase/" 
+"Claude/" 

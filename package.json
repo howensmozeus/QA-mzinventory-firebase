@@ -1,0 +1,32 @@
+{
+  "name": "mzinventory-firebase",
+  "version": "1.0.0",
+  "description": "MoZeus Inventory Management System\r 🎯 Project Overview\r A modern, real-time inventory management system built with Firebase for tracking and managing organizational equipment such as iPads, Surface devices, and other hardware. The system provides comprehensive check-in/check-out functionality, real-time database viewing, and administrative controls for efficient equipment management.\r 🚀 What This System Does\r Core Purpose\r Organizations often struggle with tracking shared equipment - knowing what devices are available, who has them, and when they'll be returned. This system solves those problems by providing:",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "vite public",
+    "build": "vite build public",
+    "preview": "vite preview public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/howensmozeus/mzinventory-firebase.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/howensmozeus/mzinventory-firebase/issues"
+  },
+  "homepage": "https://github.com/howensmozeus/mzinventory-firebase#readme",
+  "dependencies": {
+    "firebase": "^11.10.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "projects": {
+    "default": "mzinventory-firebase"
+  },
+  "targets": {
+    "mzinventory-firebase": {
+      "hosting": {
+        "production": [
+          "mzinventory-firebase"
+        ],
+        "staging": [
+          "mzinventory-staging"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
